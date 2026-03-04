@@ -9,7 +9,7 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+The project uses a 10KHz clock pulse to operate a 7 Seg display.
 
 ## How to test
 
